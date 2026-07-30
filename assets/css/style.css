@@ -724,6 +724,7 @@ textarea.input-field {
 .footer {
     background-color: var(--eerie-black-2);
     padding-block-end: 30px;
+    margin-bottom: 50px;
 }
 
 .footer-top {
@@ -885,7 +886,7 @@ a.contact-link:is(:hover, :focus) {
 \*-----------------------------------*/
 .back-top-btn {
     position: fixed;
-    bottom: 10px;
+    bottom: 60px;
     right: 20px;
     background-color: var(--harvest-gold);
     color: var(--white);
@@ -902,6 +903,28 @@ a.contact-link:is(:hover, :focus) {
     opacity: 1;
     visibility: visible;
     transform: translateY(-10px);
+}
+
+/* Remerciements au concepteur et à Copilote */
+#thank-you-footer {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background-color: #f8f8f8;
+  color: black;
+  text-align: center;
+  padding: 15px;
+  font-size: 1.5rem;
+  opacity: 0;
+  transform: translateY(100%);
+  transition: opacity 1s ease, transform 1s ease;
+  z-index: 1000;
+}
+
+#thank-you-footer.visible {
+  opacity: 1;
+  transform: translateY(0);
 }
 
 
